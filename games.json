@@ -1,5 +1,5 @@
 {
- "updated": 1794690579,
+ "updated": 1795922818,
  "games": {
   "10548784271": {
    "script": "Games/TimberPets.lua",
@@ -100,6 +100,10 @@
   "8172250815": {
    "script": "Games/StandOut.lua",
    "name": "Stand Out"
+  },
+  "1359573625": {
+   "script": "Games/Deepwoken.lua",
+   "name": "Deepwoken"
   }
  }
 }
