@@ -112,6 +112,10 @@
   "10658258369": {
    "script": "Games/SuperNations.lua",
    "name": "SuperNations"
+  },
+  "10774764208": {
+   "script": "Games/AnimePixelLegends.lua",
+   "name": "Anime Pixel Legends"
   }
  }
 }
