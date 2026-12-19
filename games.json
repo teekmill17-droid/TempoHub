@@ -116,6 +116,10 @@
   "10774764208": {
    "script": "Games/AnimePixelLegends.lua",
    "name": "Anime Pixel Legends"
+  },
+  "10770730129": {
+   "script": "Games/RagdollSoccer.lua",
+   "name": "Ragdoll Soccer"
   }
  }
 }
