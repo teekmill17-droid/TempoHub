@@ -120,6 +120,10 @@
   "10770730129": {
    "script": "Games/RagdollSoccer.lua",
    "name": "Ragdoll Soccer"
+  },
+  "10771959469": {
+   "script": "Games/Calamity.lua",
+   "name": "Calamity"
   }
  }
 }
