@@ -124,6 +124,10 @@
   "10771959469": {
    "script": "Games/Calamity.lua",
    "name": "Calamity"
+  },
+  "6216468795": {
+   "script": "Games/WeakLegacy2.lua",
+   "name": "Weak Legacy 2"
   }
  }
 }
